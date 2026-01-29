@@ -1,0 +1,16 @@
+[package]
+name = "opensearch"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+documentation.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords.workspace = true
+readme.workspace = true
+
+[dependencies]
+opensearch = "2.3.0"
+serde = "~1"
+serde_json = "~1"
+tokio = { version = "*", features = ["full"] }
