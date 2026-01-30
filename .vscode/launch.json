@@ -1,0 +1,59 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug'opensearch'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=opensearch",
+                    "--package=opensearch"
+                ]
+            },
+            "args": []
+        },
+        {
+            "name": "Debug unit tests in 'opensearch'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=opensearch",
+                    "--package=opensearch"
+                ]
+            }
+        },
+        {
+            "name": "Debug 'paro'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "run",
+                    "--bin=paro",
+                    "--package=paro"
+                ]
+            },
+            "args": [],
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "name": "Debug unit tests in 'paro'",
+            "type": "lldb",
+            "request": "launch",
+            "cargo": {
+                "args": [
+                    "test",
+                    "--bin=paro",
+                    "--package=paro"
+                ]
+            }
+        }
+    ]
+}
